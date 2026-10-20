@@ -1,13 +1,14 @@
 # 9_Assets
 
 The showcase of Kaiju: what the [zUrp Astronomics website](https://zurp-astronomics.github.io/kaiju/) and this repository's
-README display. It belongs to the zUrp Astronomics organisation, which keeps it consistent across
-all its products.
+README display. The project writes its content; the zUrp Astronomics organisation keeps its form
+consistent across all its products.
 
 | File | What it is | Shown on |
 |---|---|---|
 | `zurp.yml` | the product sheet: name, tagline, slogan, section, status, description, accent colour | the website, the organisation README |
 | `kaiju.webp` | the poster, 1254 × 1254 | the website, the README header |
+| `manual/overview.en.md` | the product-page manual, Overview tab | the website, the Overview tab of the product page |
 
 Images here are WebP copies sized for display. Full-size originals stay where they are produced (`1_Board/`, `2_Hardware/`…).
 
