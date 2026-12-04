@@ -4,42 +4,73 @@
 # STATUS: active — affiche « or » (série 2.2), décision de l'humain du 2026-10-06 ; en WebP depuis la
 #         campagne #81 de l'org (2026-10-10)
 #
-# Le site lit cette fiche au build, avec l'affiche à côté. Tout le texte est en ANGLAIS (langue du
-# site). Aucune caractéristique technique inventée : rien qui ne soit donné par l'humain.
+# Le site lit cette fiche au build, avec l'affiche à côté. Les textes sont écrits par langue (fr, en :
+# readme-kit § 9), sauf le slogan, écrit une fois en anglais comme sur l'affiche. Aucune
+# caractéristique technique inventée : rien qui ne soit donné par l'humain.
 #
-# Déduit, donc ABSENT d'ici (un champ en trop fait échouer le build du site) : le slug (nom du dépôt
-# en minuscules → /kaiju/ ; ne pas renommer le dépôt), l'URL du dépôt, la version (tag de la
-# dernière release GitHub), le rang dans sa section, la licence (détectée dans LICENSE).
+# Déduit, donc ABSENT d'ici (un champ en trop est ignoré par le site, et signalé) : le slug (nom
+# du dépôt en minuscules → /kaiju/ ; ne pas renommer le dépôt), l'URL du dépôt, la version (tag de
+# la dernière release GitHub), le rang dans sa section, la licence (détectée dans LICENSE).
 
 name: Kaiju
-tagline: >-
-  An all-in-one alt-az smart telescope on an Intel N100 — a free, open-source SeeStar on steroids.
+tagline:
+  fr: >-
+    Un télescope intelligent alt-az tout-en-un sur un Intel N100 — un SeeStar libre et open source,
+    sous stéroïdes.
+  en: >-
+    An all-in-one alt-az smart telescope on an Intel N100 — a free, open-source SeeStar on steroids.
 slogan: Over-engineered by principle   # tel qu'écrit sur l'affiche
-category: Mount
+category:
+  fr: Monture
+  en: Mount
 section: mounts           # mounts | cameras | gadgets | future
 status: wip               # wip | future | released — décidé par l'humain, jamais déduit d'une release
 
 description:
-  - >-
-    Smart telescopes are cute: sealed plastic, a tiny sensor behind a tiny lens, and an app that
-    tells you what you're allowed to do. Kaiju takes the same all-in-one idea and removes every
-    limit.
-  - >-
-    A harmonic alt-az head with an Intel N100 inside — a real computer, not a toy chip — carrying a
-    Samyang AF 135 mm f/1.8 and an APS-C camera. It's built to crush the plastic boxes, not to
-    compete with them.
-  - >-
-    Kaiju is where the whole zUrp bestiary ends up: Maelstrom behind the glass, Basilisk driving the
-    lens, Kraken feeding the power, Unicorn moving the axes. About 5,000 hours of astro tinkering,
-    condensed into one machine.
-  - >-
-    Glorious and shiny, but made the low-tech way: it smells of cold coffee, solder flux and a 3D
-    printer that hasn't cooled down in weeks. One cave we refuse to enter is grinding glass. For
-    everything else, buying is cheating.
+  fr:
+    - >-
+      Les télescopes intelligents sont mignons : du plastique scellé, un petit capteur derrière un
+      petit objectif, et une appli qui vous dit ce que vous avez le droit de faire. Kaiju reprend la
+      même idée du tout-en-un et en retire toutes les limites.
+    - >-
+      Une tête alt-az à réducteurs harmoniques avec un Intel N100 à bord — un vrai ordinateur, pas
+      une puce jouet — qui porte un Samyang AF 135 mm f/1.8 et une caméra APS-C. Il est fait pour
+      écraser les boîtes en plastique, pas pour rivaliser avec elles.
+    - >-
+      Kaiju, c'est là que finit tout le bestiaire zUrp : Maelstrom derrière le verre, Basilisk aux
+      commandes de l'objectif, Kraken à l'alimentation, Unicorn aux moteurs des axes. Environ
+      5 000 heures de bricolage astro, condensées en une seule machine.
+    - >-
+      Glorieuse et rutilante, mais faite à la manière low-tech : elle sent le café froid, le flux de
+      soudure et l'imprimante 3D qui n'a pas refroidi depuis des semaines. Une caverne où nous
+      refusons d'entrer : le polissage du verre. Pour tout le reste, acheter, c'est tricher.
+  en:
+    - >-
+      Smart telescopes are cute: sealed plastic, a tiny sensor behind a tiny lens, and an app that
+      tells you what you're allowed to do. Kaiju takes the same all-in-one idea and removes every
+      limit.
+    - >-
+      A harmonic alt-az head with an Intel N100 inside — a real computer, not a toy chip — carrying a
+      Samyang AF 135 mm f/1.8 and an APS-C camera. It's built to crush the plastic boxes, not to
+      compete with them.
+    - >-
+      Kaiju is where the whole zUrp bestiary ends up: Maelstrom behind the glass, Basilisk driving the
+      lens, Kraken feeding the power, Unicorn moving the axes. About 5,000 hours of astro tinkering,
+      condensed into one machine.
+    - >-
+      Glorious and shiny, but made the low-tech way: it smells of cold coffee, solder flux and a 3D
+      printer that hasn't cooled down in weeks. One cave we refuse to enter is grinding glass. For
+      everything else, buying is cheating.
 
 poster: kaiju.webp        # à côté de cette fiche — l'affiche « or », série 2.2 (1254 × 1254)
-posterAlt: >-
-  Kaiju poster on a worn, chipped cream plate: a gold-and-steel armoured mechanical kaiju with
-  glowing golden eyes roars in front of a pale full moon, one clawed hand thrust forward, between
-  golden rays and blueprint sketches of itself, above the slogan “Over-engineered by principle”.
+posterAlt:
+  fr: >-
+    Affiche de Kaiju sur une plaque crème usée et écaillée : un kaiju mécanique cuirassé d'or et
+    d'acier, aux yeux dorés luminescents, rugit devant une pâle pleine lune, une main griffue tendue
+    en avant, entre des rayons dorés et des croquis techniques de lui-même, au-dessus du slogan
+    « Over-engineered by principle ».
+  en: >-
+    Kaiju poster on a worn, chipped cream plate: a gold-and-steel armoured mechanical kaiju with
+    glowing golden eyes roars in front of a pale full moon, one clawed hand thrust forward, between
+    golden rays and blueprint sketches of itself, above the slogan “Over-engineered by principle”.
 accent: '#d0913b'         # couleur des rayons de l'affiche (médiane relevée sur la 2.2 « or »)
